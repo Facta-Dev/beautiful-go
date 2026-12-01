@@ -11,6 +11,10 @@ fails when the two differ.
 
 - Nothing yet; the first cut of the skills is drafted under [0.1.0].
 
+## [0.1.1] - 2026-11-22
+
+- Release 0.1.1.
+
 ## [0.1.0] - draft
 
 First release, mirroring beautifulrust 1.0.0 in shape: three skills, packaging, license,
@@ -53,5 +57,6 @@ attribution.
   and pull request. All validators are stdlib-Python-only.
 - **MIT license, source attribution in the README, and a plugin icon.**
 
-[Unreleased]: https://github.com/Facta-Dev/beautifulgo/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/Facta-Dev/beautifulgo/compare/v0.1.1...HEAD
 [0.1.0]: https://github.com/Facta-Dev/beautifulgo/releases/tag/v0.1.0
+[0.1.1]: https://github.com/Facta-Dev/beautifulgo/releases/tag/v0.1.1
