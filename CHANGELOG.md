@@ -7,6 +7,8 @@ fails when the two differ.
 
 ## [Unreleased]
 
+- Documented the pre-code design contract ([`PLAYBOOK_BLUEPRINT.md`](https://github.com/Facta-Dev/ai-coding-playbook/blob/main/PLAYBOOK_BLUEPRINT.md)) in the routing rule and README; corrected the series count to thirteen.
+
 ### Added
 
 - Nothing yet; the first cut of the skills is drafted under [0.1.0].
