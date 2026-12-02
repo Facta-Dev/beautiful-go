@@ -7,9 +7,19 @@ fails when the two differ.
 
 ## [Unreleased]
 
+- Added [`beautifuldevops`](https://github.com/Facta-Dev/beautifuldevops) as the fifteenth implementation; the series now reads fifteen implementations in the README and routing rule. The kit count stays thirteen.
+
+- Added [`beautifulmcp`](https://github.com/Facta-Dev/beautifulmcp) as the fourteenth implementation; the series now reads fourteen implementations in the README and routing rule. The kit count stays thirteen.
+
+- Documented the pre-code design contract ([`PLAYBOOK_BLUEPRINT.md`](https://github.com/Facta-Dev/ai-coding-playbook/blob/main/PLAYBOOK_BLUEPRINT.md)) in the routing rule and README; corrected the series count to thirteen.
+
 ### Added
 
 - Nothing yet; the first cut of the skills is drafted under [0.1.0].
+
+## [0.1.1] - 2026-11-22
+
+- Release 0.1.1.
 
 ## [0.1.0] - draft
 
@@ -53,5 +63,6 @@ attribution.
   and pull request. All validators are stdlib-Python-only.
 - **MIT license, source attribution in the README, and a plugin icon.**
 
-[Unreleased]: https://github.com/Facta-Dev/beautifulgo/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/Facta-Dev/beautifulgo/compare/v0.1.1...HEAD
 [0.1.0]: https://github.com/Facta-Dev/beautifulgo/releases/tag/v0.1.0
+[0.1.1]: https://github.com/Facta-Dev/beautifulgo/releases/tag/v0.1.1
