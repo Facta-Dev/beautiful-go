@@ -2,7 +2,7 @@
   "schema_version": 1,
   "diagram_type": "architecture",
   "meta": {
-    "title": "beautifulgo — Services & Slices",
+    "title": "beautiful-go — Services & Slices",
     "quality_profile": "showcase",
     "output": "docs/architecture/services-slices.architecture.html"
   },

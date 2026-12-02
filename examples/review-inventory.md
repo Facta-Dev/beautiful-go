@@ -305,7 +305,7 @@ design note.
 
 ## Suggested lints
 
-This module has no `.golangci.yml` in the snapshot. Adding the beautifulgo
+This module has no `.golangci.yml` in the snapshot. Adding the beautiful-go
 drop-in (`lints/.golangci.yml`) would have caught, automatically:
 
 - both swallowed errors (the `_, err :=` drop in `OrdersForEmail` and the

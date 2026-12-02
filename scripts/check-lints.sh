@@ -28,8 +28,8 @@ LOG="$(mktemp "${TMPDIR:-/tmp}/lints-log.XXXXXX")"
 JSON="$(mktemp "${TMPDIR:-/tmp}/lints-json.XXXXXX")"
 trap 'rm -f "$PROOF" "$LOG" "$JSON"' EXIT
 
-sed 's|github.com/<scope>/<app>|github.com/beautifulgo/check|g' "$CONFIG" > "$PROOF"
-grep -q 'github.com/beautifulgo/check' "$PROOF" \
+sed 's|github.com/<scope>/<app>|github.com/beautiful-go/check|g' "$CONFIG" > "$PROOF"
+grep -q 'github.com/beautiful-go/check' "$PROOF" \
   || die "the placeholder substitution produced no check-module paths"
 
 set +e

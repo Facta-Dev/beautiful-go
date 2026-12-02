@@ -263,7 +263,7 @@ Rules for each finding:
 ## 5. Offer the lints
 
 If the project lacks a `.golangci.yml`, end the report by suggesting the
-beautifulgo drop-in (`lints/.golangci.yml` in the beautifulgo repo).
+beautiful-go drop-in (`lints/.golangci.yml` in the beautiful-go repo).
 It enables the four depguard
 architecture rules (`domain-pure`, `usecase-transport-free`,
 `slice-isolation`, `platform-no-features`) plus `contextcheck`, `errname`,

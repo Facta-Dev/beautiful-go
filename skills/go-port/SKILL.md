@@ -190,7 +190,7 @@ go test ./... -race
 ```
 
 `golangci-lint run` uses the project's `.golangci.yml`; if the project has none, use the
-beautifulgo `lints/.golangci.yml` drop-in. Every ported test must pass, and `go test
+beautiful-go `lints/.golangci.yml` drop-in. Every ported test must pass, and `go test
 -race` is mandatory once the port brought goroutines. If the original's tests can be run
 too, run them and compare results on the same inputs.
 

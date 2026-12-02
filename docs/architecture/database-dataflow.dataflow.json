@@ -2,7 +2,7 @@
   "schema_version": 1,
   "diagram_type": "dataflow",
   "meta": {
-    "title": "beautifulgo — Dataflow: identity + River jobs",
+    "title": "beautiful-go — Dataflow: identity + River jobs",
     "quality_profile": "showcase",
     "output": "database-dataflow.dataflow.html"
   },

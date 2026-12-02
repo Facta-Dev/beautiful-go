@@ -2,7 +2,7 @@
   "schema_version": 1,
   "diagram_type": "sequence",
   "meta": {
-    "title": "beautifulgo — Auth Sequence",
+    "title": "beautiful-go — Auth Sequence",
     "quality_profile": "showcase",
     "views": [
       {

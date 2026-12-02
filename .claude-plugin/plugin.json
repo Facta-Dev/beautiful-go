@@ -7,8 +7,8 @@
     "name": "Facta-Dev",
     "url": "https://github.com/Facta-Dev"
   },
-  "homepage": "https://github.com/Facta-Dev/beautifulgo",
-  "repository": "https://github.com/Facta-Dev/beautifulgo",
+  "homepage": "https://github.com/Facta-Dev/beautiful-go",
+  "repository": "https://github.com/Facta-Dev/beautiful-go",
   "skills": [
     "./skills/go-best-practices",
     "./skills/go-review",

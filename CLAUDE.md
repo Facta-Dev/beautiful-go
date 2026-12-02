@@ -1,4 +1,4 @@
-# beautifulgo — agent instructions
+# beautiful-go — agent instructions
 
 <!-- model-routing:ollama -->
 ## Model routing (Claude Code + Ollama)

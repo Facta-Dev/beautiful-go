@@ -221,7 +221,7 @@ The [`skills`](https://github.com/vercel-labs/skills) installer supports most ag
 (Node 22.20 or later):
 
 ```bash
-npx skills add Facta-Dev/beautifulgo
+npx skills add Facta-Dev/beautiful-go
 ```
 
 Add `-g` to install for your user instead of the current project, or `-a <agent>` to pick
@@ -232,27 +232,27 @@ an agent, such as `-a codex` or `-a cursor`.
 Install it as a plugin so updates arrive with one command:
 
 ```bash
-claude plugin install beautiful-go --marketplace Facta-Dev/beautifulgo
+claude plugin install beautiful-go --marketplace Facta-Dev/beautiful-go
 ```
 
 Inside a session, the same thing is:
 
 ```
-/plugin marketplace add Facta-Dev/beautifulgo
+/plugin marketplace add Facta-Dev/beautiful-go
 /plugin install beautiful-go@beautiful-go
 ```
 
 This installs all three skills. They appear as `/beautiful-go:go-best-practices`,
 `/beautiful-go:go-review`, and `/beautiful-go:go-port`, though you rarely need to call
 them, since they trigger on their own. To try it for one session without installing,
-clone the repo and run `claude --plugin-dir ./beautifulgo`.
+clone the repo and run `claude --plugin-dir ./beautiful-go`.
 
 ### OpenAI Codex
 
 Install it as a plugin:
 
 ```bash
-codex plugin marketplace add Facta-Dev/beautifulgo
+codex plugin marketplace add Facta-Dev/beautiful-go
 codex plugin add beautiful-go@beautiful-go
 ```
 
@@ -265,9 +265,9 @@ ChatGPT desktop app.
 With GitHub CLI 2.90 or later:
 
 ```bash
-gh skill install Facta-Dev/beautifulgo go-best-practices
-gh skill install Facta-Dev/beautifulgo go-review
-gh skill install Facta-Dev/beautifulgo go-port
+gh skill install Facta-Dev/beautiful-go go-best-practices
+gh skill install Facta-Dev/beautiful-go go-review
+gh skill install Facta-Dev/beautiful-go go-port
 ```
 
 This installs into the current project by default. Add `--scope user` to install for your
@@ -276,9 +276,9 @@ user, or `--agent <name>` to install for a different agent.
 ### Gemini CLI
 
 ```bash
-gemini skills install https://github.com/Facta-Dev/beautifulgo --path skills/go-best-practices
-gemini skills install https://github.com/Facta-Dev/beautifulgo --path skills/go-review
-gemini skills install https://github.com/Facta-Dev/beautifulgo --path skills/go-port
+gemini skills install https://github.com/Facta-Dev/beautiful-go --path skills/go-best-practices
+gemini skills install https://github.com/Facta-Dev/beautiful-go --path skills/go-review
+gemini skills install https://github.com/Facta-Dev/beautiful-go --path skills/go-port
 ```
 
 ### Cursor or anything else: copy the folder
@@ -287,9 +287,9 @@ Clone the repo and copy the three skill folders into your agent's skills directo
 Most agents now read the shared `.agents/skills/` location:
 
 ```bash
-git clone https://github.com/Facta-Dev/beautifulgo
+git clone https://github.com/Facta-Dev/beautiful-go
 mkdir -p ~/.agents/skills
-cp -R beautifulgo/skills/go-* ~/.agents/skills/
+cp -R beautiful-go/skills/go-* ~/.agents/skills/
 ```
 
 | Agent | User directory | Project directory |
@@ -489,7 +489,7 @@ while coding:
 ## Layout
 
 ```
-beautifulgo/
+beautiful-go/
 ├── .claude-plugin/
 │   ├── plugin.json         Claude Code plugin manifest
 │   └── marketplace.json    lets this repo act as its own marketplace
@@ -644,19 +644,19 @@ The skill text, the digests, and the config in this repository are MIT licensed 
 
 Beautiful Go is part of the Beautiful series for the facta playbooks:
 [beautiful-j2ee](https://github.com/Facta-Dev/beautiful-j2ee),
-[beautifulandroid](https://github.com/Facta-Dev/beautifulandroid),
-[beautifulcli](https://github.com/Facta-Dev/beautifulcli),
-[beautifuldevops](https://github.com/Facta-Dev/beautifuldevops),
-[beautifulelectron](https://github.com/Facta-Dev/beautifulelectron),
-[beautifulextension](https://github.com/Facta-Dev/beautifulextension),
-[beautifulios](https://github.com/Facta-Dev/beautifulios),
-[beautifulmcp](https://github.com/Facta-Dev/beautifulmcp),
-[beautifulnodejs](https://github.com/Facta-Dev/beautifulnodejs),
-[beautifulpython](https://github.com/Facta-Dev/beautifulpython),
-[beautifulqt](https://github.com/Facta-Dev/beautifulqt),
-[beautifulreact](https://github.com/Facta-Dev/beautifulreact),
-[beautifulreactnative](https://github.com/Facta-Dev/beautifulreactnative),
-[beautifulrust](https://github.com/Facta-Dev/beautifulrust).
+[beautiful-android](https://github.com/Facta-Dev/beautiful-android),
+[beautiful-cli](https://github.com/Facta-Dev/beautiful-cli),
+[beautiful-devops](https://github.com/Facta-Dev/beautiful-devops),
+[beautiful-electron](https://github.com/Facta-Dev/beautiful-electron),
+[beautiful-extension](https://github.com/Facta-Dev/beautiful-extension),
+[beautiful-ios](https://github.com/Facta-Dev/beautiful-ios),
+[beautiful-mcp](https://github.com/Facta-Dev/beautiful-mcp),
+[beautiful-nodejs](https://github.com/Facta-Dev/beautiful-nodejs),
+[beautiful-python](https://github.com/Facta-Dev/beautiful-python),
+[beautiful-qt](https://github.com/Facta-Dev/beautiful-qt),
+[beautiful-react](https://github.com/Facta-Dev/beautiful-react),
+[beautiful-react-native](https://github.com/Facta-Dev/beautiful-react-native),
+[beautiful-rust](https://github.com/Facta-Dev/beautiful-rust).
 
 ## License
 

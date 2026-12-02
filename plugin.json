@@ -7,8 +7,8 @@
     "name": "Facta-Dev",
     "url": "https://github.com/Facta-Dev"
   },
-  "homepage": "https://github.com/Facta-Dev/beautifulgo",
-  "repository": "https://github.com/Facta-Dev/beautifulgo",
+  "homepage": "https://github.com/Facta-Dev/beautiful-go",
+  "repository": "https://github.com/Facta-Dev/beautiful-go",
   "license": "MIT",
   "keywords": [
     "api-design",
@@ -35,9 +35,9 @@
           "Review Go code with cited rules",
           "Port code to Go with the same behavior"
         ],
-        "websiteURL": "https://github.com/Facta-Dev/beautifulgo",
-        "supportURL": "https://github.com/Facta-Dev/beautifulgo/issues",
-        "privacyPolicyURL": "https://github.com/Facta-Dev/beautifulgo/blob/main/PRIVACY.md",
+        "websiteURL": "https://github.com/Facta-Dev/beautiful-go",
+        "supportURL": "https://github.com/Facta-Dev/beautiful-go/issues",
+        "privacyPolicyURL": "https://github.com/Facta-Dev/beautiful-go/blob/main/PRIVACY.md",
         "defaultPrompt": [
           "Review this Go module and list what to fix first",
           "Port this Python module to idiomatic Go",

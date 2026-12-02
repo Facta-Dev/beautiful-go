@@ -10,7 +10,7 @@ backend-go stack, plus a proof module that shows every rule firing.
   staticcheck, and unused; the `enable` list adds contextcheck, depguard,
   errname, errorlint, and noctx; `formatters` enables gofmt.
 - `lints/check/` — the "every rule fires" proof. A throwaway Go module
-  (`github.com/beautifulgo/check`) with a clean reference slice (domain,
+  (`github.com/beautiful-go/check`) with a clean reference slice (domain,
   ports, usecase) that must produce zero findings, and one deliberately
   violating file per rule, each violation on a line ending with a
   `// want <linter>` marker.

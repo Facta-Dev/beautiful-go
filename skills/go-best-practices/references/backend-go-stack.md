@@ -18,7 +18,7 @@ compile; depguard supplies the file-level edges the package graph cannot see.
 ## The four depguard rules
 
 These four names are the shared vocabulary between this digest and the
-beautifulgo `lints/.golangci.yml` drop-in. SKILL.md section 2 reproduces the
+beautiful-go `lints/.golangci.yml` drop-in. SKILL.md section 2 reproduces the
 same table; drift between the two is a checklist failure.
 
 | depguard rule | Files governed | Forbidden imports |

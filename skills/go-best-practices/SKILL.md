@@ -169,7 +169,7 @@ go tool sqlc generate && make gen-check   # stack projects; must be a no-op
   NEVER use `//nolint:depguard` to sneak an import edge past the architecture
   law — fix the shape, or argue the rule in review.
 - Configure lints once in `.golangci.yml`. If the project has none, suggest the
-  drop-in from https://github.com/beautifulgo; it encodes the depguard contract
+  drop-in from https://github.com/beautiful-go; it encodes the depguard contract
   in §2, and every project other than the facta template substitutes its module
   path once for the `github.com/<scope>/<app>` placeholder (see
   `lints/README.md`).
