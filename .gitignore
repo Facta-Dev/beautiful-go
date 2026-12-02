@@ -6,3 +6,4 @@ CLAUDE.local.md
 .claude/backups/
 .claude/logs/
 .codegraph/
+.claude/costs.json
