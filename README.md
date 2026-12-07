@@ -36,11 +36,6 @@ Where the sources disagree, the skill picks a side and says which.
 
 *Status: first release in progress — see the [changelog](CHANGELOG.md).*
 
-<p align="center">
-  <img src="docs/architecture/overview.svg"
-       alt="Architecture overview: HTTP, WS, SSE, and CLI clients reach cmd/api (wired with google/wire, routed with chi); feature slices (auth, widgets, realtime) hold six files whose use cases call consumer-defined ports; adapters beneath the slices (pgx/v5 + sqlc, go-redis on Dragonfly, River, authx) satisfy those ports; depguard pills — slice-isolation, usecase-transport-free, domain-pure, platform-no-features — guard each ring boundary, and CI runs the checker, lints harness, examples, and unittest gates." />
-</p>
-
 ## The playbooks
 
 These skills are the runnable, machine-checked enforcement of the
@@ -523,7 +518,7 @@ beautiful-go/
 ├── examples/
 │   └── review-inventory.md a real review report
 ├── docs/
-│   └── architecture/       rendered HTML diagrams + overview.svg
+│   └── architecture/       rendered HTML diagrams, SVG exports + overview.svg
 ├── CHANGELOG.md
 ├── CONTRIBUTING.md
 ├── PRIVACY.md
@@ -534,18 +529,24 @@ beautiful-go/
 
 The repository ships eight [Archify](https://github.com/tt-a1i/archify) diagrams under
 [`docs/architecture/`](docs/architecture/README.md), each a standalone HTML page you can
-open, explore and share; the `overview.svg` above is the visual summary.
+open, explore and share, next to its static SVG export; the `overview.svg` hero is the
+visual summary.
 
-| Diagram | What it shows |
-|---|---|
-| [c4-containers](docs/architecture/c4-containers.html) | Clients, ingress, the chi API, the River worker, Postgres, Redis and the mail vendor |
-| [services-slices](docs/architecture/services-slices.architecture.html) | The wire composition root, feature slices, platform and adapters, with the depguard walls |
-| [auth-algorithm](docs/architecture/auth-algorithm.workflow.html) | Signup, code, verify and the password-first login gates with rotating refresh |
-| [outbox-algorithm](docs/architecture/outbox-algorithm.workflow.html) | River's same-transaction enqueue, retries, schedules and the discard path |
-| [auth-sequence](docs/architecture/auth-sequence.sequence.html) | The auth request chain across the slices, Postgres, the worker and the mail vendor |
-| [outbox-sequence](docs/architecture/outbox-sequence.sequence.html) | The worker's message trace, ack, backoff and janitor purge |
-| [database-dataflow](docs/architecture/database-dataflow.dataflow.html) | Identity data, river jobs and the sender |
-| [runtime-lifecycle](docs/architecture/runtime-lifecycle.lifecycle.html) | Boot, wire, serve, readyz and the fail-closed endings |
+<p align="center">
+  <img src="docs/architecture/overview.svg"
+       alt="Architecture overview: HTTP, WS, SSE, and CLI clients reach cmd/api (wired with google/wire, routed with chi); feature slices (auth, widgets, realtime) hold six files whose use cases call consumer-defined ports; adapters beneath the slices (pgx/v5 + sqlc, go-redis on Dragonfly, River, authx) satisfy those ports; depguard pills (slice-isolation, usecase-transport-free, domain-pure, platform-no-features) guard each ring boundary, and CI runs the checker, lints harness, examples, and unittest gates." />
+</p>
+
+| Diagram | SVG | What it shows |
+|---|---|---|
+| [c4-containers](docs/architecture/c4-containers.html) | [svg](docs/architecture/c4-containers.svg) | Clients, ingress, the chi API, the River worker, Postgres, Redis and the mail vendor |
+| [services-slices](docs/architecture/services-slices.architecture.html) | [svg](docs/architecture/services-slices.architecture.svg) | The wire composition root, feature slices, platform and adapters, with the depguard walls |
+| [auth-algorithm](docs/architecture/auth-algorithm.workflow.html) | [svg](docs/architecture/auth-algorithm.workflow.svg) | Signup, code, verify and the password-first login gates with rotating refresh |
+| [outbox-algorithm](docs/architecture/outbox-algorithm.workflow.html) | [svg](docs/architecture/outbox-algorithm.workflow.svg) | River's same-transaction enqueue, retries, schedules and the discard path |
+| [auth-sequence](docs/architecture/auth-sequence.sequence.html) | [svg](docs/architecture/auth-sequence.sequence.svg) | The auth request chain across the slices, Postgres, the worker and the mail vendor |
+| [outbox-sequence](docs/architecture/outbox-sequence.sequence.html) | [svg](docs/architecture/outbox-sequence.sequence.svg) | The worker's message trace, ack, backoff and janitor purge |
+| [database-dataflow](docs/architecture/database-dataflow.dataflow.html) | [svg](docs/architecture/database-dataflow.dataflow.svg) | Identity data, river jobs and the sender |
+| [runtime-lifecycle](docs/architecture/runtime-lifecycle.lifecycle.html) | [svg](docs/architecture/runtime-lifecycle.lifecycle.svg) | Boot, wire, serve, readyz and the fail-closed endings |
 
 ## Testing the skills
 
