@@ -63,6 +63,10 @@
         "14": {
           "first_line": "// RIGHT",
           "skip": "body elided with ...; the fence shows one shape, not a program"
+        },
+        "20": {
+          "first_line": "// http.go — the handler reads the wildcard by its chi name, the",
+          "skip": "body elided with ...; the fence shows one shape, not a program"
         }
       }
     }
