@@ -105,7 +105,7 @@ for path in files:
         except Exception:
             cost = None
         if cost is not None:
-            entry["cost_usd"] += cost
+            entry["cost_usd"] += float(cost)
 
 if not models:
     sys.exit(0)
