@@ -536,7 +536,10 @@ class Checker:
     ) -> Tuple[Optional[str], Optional[str]]:
         plugin = self._load_json(plugin_path)
         market = self._load_json(market_path)
-        raw_plugin_text = plugin_path.read_text(encoding="utf-8") if plugin_path.is_file() else ""
+        try:
+            raw_plugin_text = plugin_path.read_text(encoding="utf-8")
+        except OSError:
+            raw_plugin_text = ""
         version = None
         plugin_name = None
         if isinstance(plugin, dict):
@@ -554,6 +557,8 @@ class Checker:
                     _json_key_line(plugin_path, "version"),
                     "version %r is not semver" % version,
                 )
+        elif plugin is not None:
+            self.add(plugin_path, 1, "must be a JSON object")
         if isinstance(market, dict) and plugin_name:
             market_name = market.get("name")
             if market_name != plugin_name:
@@ -619,7 +624,10 @@ class Checker:
         skill_names: Sequence[str] = (),
     ) -> None:
         data = self._load_json(path)
-        raw_text = path.read_text(encoding="utf-8") if path.is_file() else ""
+        try:
+            raw_text = path.read_text(encoding="utf-8")
+        except OSError:
+            raw_text = ""
         if not isinstance(data, dict):
             if data is not None:
                 self.add(path, 1, "must be a JSON object")
@@ -1198,7 +1206,7 @@ def _normalize_url(raw: str) -> str:
 
 
 def _is_relative(url: str) -> bool:
-    if not url or url.startswith("#") or url.startswith("//"):
+    if not url or url.startswith("#") or url.startswith("//") or url.startswith("/"):
         return False
     if SCHEME_RE.match(url):
         return False

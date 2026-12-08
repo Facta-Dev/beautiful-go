@@ -20,8 +20,8 @@ command -v python3 >/dev/null 2>&1 || die "python3 not found on PATH" 2
 command -v go >/dev/null 2>&1 || die "go not found on PATH" 2
 command -v golangci-lint >/dev/null 2>&1 || die "golangci-lint not found on PATH" 2
 V="$(golangci-lint version 2>/dev/null || true)"
-echo "$V" | grep -Eq 'version [0-9]+\.' || die "cannot read the golangci-lint version ($V)" 2
-echo "$V" | grep -Eq 'version 2\.' || die "golangci-lint v2.x is required, found: $V" 2
+echo "$V" | grep -Eq 'version v?[0-9]+\.' || die "cannot read the golangci-lint version ($V)" 2
+echo "$V" | grep -Eq 'version v?2\.' || die "golangci-lint v2.x is required, found: $V" 2
 
 PROOF="$CHECK/.golangci.proof.yml"
 LOG="$(mktemp "${TMPDIR:-/tmp}/lints-log.XXXXXX")"
@@ -138,14 +138,14 @@ consumed = set()
 report = []
 for rel, line_no, want in markers:
     hits = sorted(f for f in findings if (f[0], f[1]) == (rel, line_no) and f[2] in want)
-    if not hits:
-        report.append((rel, line_no, ", ".join(sorted(want)), "MISSING"))
-        failed = True
-        continue
     for f in hits:
         consumed.add((f[0], f[1], f[2]))
-    rule = next((r for r, l, _f in rows if _f == rel and l in want), "-")
-    report.append((rel, line_no, ", ".join(sorted(want)), "fired"))
+    missing = want - {f[2] for f in hits}
+    if missing:
+        report.append((rel, line_no, ", ".join(sorted(want)), "MISSING " + ", ".join(sorted(missing))))
+        failed = True
+    else:
+        report.append((rel, line_no, ", ".join(sorted(want)), "fired"))
 
 for rel, line_no, linter, text in findings:
     if (rel, line_no, linter) in consumed:

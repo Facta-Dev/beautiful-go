@@ -37,7 +37,7 @@ has() { printf '%s' "$cmd" | grep -Eq -- "$1"; }
 has_i() { printf '%s' "$cmd" | grep -Eiq -- "$1"; }
 
 # rm with combined -rf/-fr style flags (any single token containing r and f)
-RM_RF='rm[[:space:]]+-[A-Za-z]*([rR][A-Za-z]*f|f[A-Za-z]*[rR])[A-Za-z]*[[:space:]]+'
+RM_RF='rm[[:space:]]+-[A-Za-z]*([rR][A-Za-z]*f|f[A-Za-z]*[rR])[A-Za-z]*[[:space:]]+(--[[:space:]]+)?'
 # end-of-token: whitespace, JSON-escaped newline, a quote, ':', or end
 T='([[:space:]]|\\n|"|:|$)'
 # optional JSON-escaped quote hugging a quoted target
@@ -68,7 +68,7 @@ if has 'chmod[[:space:]]+-R[[:space:]]+777'; then
 fi
 
 # dd writing straight to a device node
-if has 'dd[[:space:]][^|;]*of=/dev/'; then
+if has 'dd[[:space:]][^|;]*of=/dev/' && ! has 'dd[[:space:]][^|;]*of=/dev/(null|zero|tty|stdout|stderr)'"${T}"; then
   echo "guard-bash: BLOCKED — dd of=/dev/* overwrites a raw device." >&2
   exit 2
 fi
