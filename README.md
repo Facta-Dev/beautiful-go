@@ -42,8 +42,10 @@ Every change to this repository is recorded in [CHANGELOG.md](CHANGELOG.md) — 
 Changelog format, dated entries, newest first (see CLAUDE.md for the convention).
 Latest, in one line: the companion registry and sibling list now read twenty-one
 implementations (beautiful-devops-cli, -extension, and -mobile joined the series), the
-cost-sync sidecar files were ignored, the hook scripts were synced, and the Open Code
-Review fixes and changelog convention landed.
+cost-sync sidecar files were ignored, the hook scripts were synced, the Open Code
+Review fixes and changelog convention landed, and the `robustness-reviewer` agent
+joined the backend agent layer — a Facta-Dev customization of the ei2
+`aap-robustness` methodology (https://facta.dev/products/ei2).
 
 ## The playbooks
 
@@ -202,7 +204,9 @@ before it is committed: `domain-pure` denies `github.com/jackc/pgx/v5` in
 This repo carries the `golang` kit plane from
 [`ai-coding-playbook`](https://github.com/Facta-Dev/ai-coding-playbook):
 `.claude/agents`, `.claude/skills`, `.claude/commands`, and the
-`model-routing:ollama` block in `CLAUDE.md`.
+`model-routing:ollama` block in `CLAUDE.md`. Some agents in this pack are
+Facta-Dev customizations of ei2 methodology agents
+(https://facta.dev/products/ei2), used under their MIT license.
 
 Verify or repair the wiring from the playbook checkout:
 

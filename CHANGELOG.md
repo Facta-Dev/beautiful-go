@@ -9,6 +9,13 @@ fails when the two differ.
 
 ### Changed
 
+- Added the `robustness-reviewer` agent to `.claude/agents/backend/` — reviews Go
+  diffs for bounded failure (timeouts, bounded retries, graceful shutdown, idempotency
+  with at-least-once delivery, rate limits, fallbacks, observability) and reports
+  severity, `file:line`, and the smallest fix. A Facta-Dev customization of the ei2
+  `aap-robustness` methodology (https://facta.dev/products/ei2), MIT; provenance in
+  `.claude/agents/backend/CREDITS.md`.
+
 - The companion registry reads twenty-one implementations: the playbook rule
   (`.claude/rules/playbooks.md`) and the README sibling list now count the 1:n series
   as twenty-one Beautiful repositories, adding
