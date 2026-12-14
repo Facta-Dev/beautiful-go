@@ -5,6 +5,29 @@ All notable changes to this project are listed here. Versions follow
 `.claude-plugin/plugin.json` and `plugin.json`, kept in step — `scripts/check-skill.py`
 fails when the two differ.
 
+## 2026-12-14
+
+### Changed
+
+- The companion registry reads twenty-one implementations: the playbook rule
+  (`.claude/rules/playbooks.md`) and the README sibling list now count the 1:n series
+  as twenty-one Beautiful repositories, adding
+  [`beautiful-devops-cli`](https://github.com/Facta-Dev/beautiful-devops-cli),
+  [`beautiful-devops-extension`](https://github.com/Facta-Dev/beautiful-devops-extension),
+  and [`beautiful-devops-mobile`](https://github.com/Facta-Dev/beautiful-devops-mobile).
+
+- Ignored the cost-sync sidecar files (`.claude/.costs.json.lock` and the PID-unique
+  temp file written beside it) in `.gitignore`, so serialized cost writes never show as
+  untracked.
+
+- Synced the canonical hook scripts under `.claude/hooks/`.
+
+- Addressed the code-review findings on the Open Code Review (`ocr`) pre-pass recorded
+  in [Unreleased].
+
+- Established the changelog convention: every change to this repository ships a dated
+  entry here in the same change; README.md carries the synthesis and link.
+
 ## [Unreleased]
 
 - Added an Open Code Review (`ocr`) pre-pass to the `review` skill: `ocr delegate preview|rule` selects the reviewable files and seeds the rule set, and a native `ocr review --model <tier>` pass can fold its line-level findings into the verdict.

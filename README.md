@@ -36,6 +36,15 @@ Where the sources disagree, the skill picks a side and says which.
 
 *Status: first release in progress — see the [changelog](CHANGELOG.md).*
 
+### Changelog
+
+Every change to this repository is recorded in [CHANGELOG.md](CHANGELOG.md) — Keep a
+Changelog format, dated entries, newest first (see CLAUDE.md for the convention).
+Latest, in one line: the companion registry and sibling list now read twenty-one
+implementations (beautiful-devops-cli, -extension, and -mobile joined the series), the
+cost-sync sidecar files were ignored, the hook scripts were synced, and the Open Code
+Review fixes and changelog convention landed.
+
 ## The playbooks
 
 These skills are the runnable, machine-checked enforcement of the
