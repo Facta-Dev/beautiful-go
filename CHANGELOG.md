@@ -37,6 +37,11 @@ fails when the two differ.
 
 ## [Unreleased]
 
+## [0.1.2] - 2026-12-14
+
+Released with this date's content: see the details below.
+
+
 - Added an Open Code Review (`ocr`) pre-pass to the `review` skill: `ocr delegate preview|rule` selects the reviewable files and seeds the rule set, and a native `ocr review --model <tier>` pass can fold its line-level findings into the verdict.
 
 - Added [`beautiful-devops`](https://github.com/Facta-Dev/beautiful-devops) as the fifteenth implementation; the series now reads fifteen implementations in the README and routing rule. The kit count stays thirteen.
@@ -95,6 +100,7 @@ attribution.
   and pull request. All validators are stdlib-Python-only.
 - **MIT license, source attribution in the README, and a plugin icon.**
 
-[Unreleased]: https://github.com/Facta-Dev/beautiful-go/compare/v0.1.1...HEAD
+[Unreleased]: https://github.com/Facta-Dev/beautiful-go/compare/v0.1.2...HEAD
+[0.1.2]: https://github.com/Facta-Dev/beautiful-go/compare/v0.1.1...v0.1.2
 [0.1.0]: https://github.com/Facta-Dev/beautiful-go/releases/tag/v0.1.0
 [0.1.1]: https://github.com/Facta-Dev/beautiful-go/releases/tag/v0.1.1
